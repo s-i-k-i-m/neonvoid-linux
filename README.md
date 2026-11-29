@@ -139,4 +139,4 @@ airootfs/                  files copied into the image
 
 ## 📄 License
 
-No license file yet — add one before publishing.
+No license file yet — consider adding one (MIT or Apache-2.0 are good defaults).
